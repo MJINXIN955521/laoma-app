@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.16.0",
-  "versionCode": 49,
-  "url": "https://aka.doubaocdn.com/s/UACAL1xdm3",
-  "size": 210492,
-  "sha256": "6eb66c65bbe9d3439e0ad3c42feecbaec297308cafbd45bd3e6b81bc1945d511",
+  "versionName": "2.17.0",
+  "versionCode": 50,
+  "url": "https://aka.doubaocdn.com/s/1EDIL7wK8n",
+  "size": 219898,
+  "sha256": "62cada7042c53c67532e893b4a61bf6779d3f07c456d6d1a93cbf00acaa58174",
   "publishedAt": "2026-12-14",
-  "notes": "图标换成「马」\n· 桌面图标里的「账」改成「马」，其余样式照旧（米白卡纸、顶黄色条、墨色描边）\n· 五个尺寸的图标一起换了，装完桌面图标会变"
+  "notes": "图标重新做了\n· 「马」放到正中间，字体没换（还是那套黑体）\n· 底色换成琥珀黄，字墨黑压在上面，描边保留\n· 原来那种上半截黄条、字贴底的排版没了，整个方块更干净\n· 五个尺寸一起换"
 }
