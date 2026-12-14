@@ -1,0 +1,10 @@
+{
+  "app": "laoma",
+  "versionName": "2.6.9",
+  "versionCode": 35,
+  "url": "https://aka.doubaocdn.com/s/e12SLkBNEb",
+  "size": 145782,
+  "sha256": "4b9aa816d19fcb15dfb07a64564b1e42b43299a6f6a0bff12af2a507be6d1bc3",
+  "publishedAt": "2026-12-14",
+  "notes": "1. 软件更新改成自动检查：进「我的 → 软件更新」自动查有没有新版，不用再到处找链接\n2. 查到新版会显示版本号和改了什么，点「下载并安装」直接下载并拉起安装\n3. 手动粘链接、选手机里的安装包保留作兜底"
+}
