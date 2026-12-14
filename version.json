@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.17.0",
-  "versionCode": 50,
-  "url": "https://aka.doubaocdn.com/s/1EDIL7wK8n",
-  "size": 219898,
-  "sha256": "62cada7042c53c67532e893b4a61bf6779d3f07c456d6d1a93cbf00acaa58174",
+  "versionName": "2.18.0",
+  "versionCode": 51,
+  "url": "https://aka.doubaocdn.com/s/brTPDxOLge",
+  "size": 220640,
+  "sha256": "3968e32c19cdecabd1dd68c94d1068655d4a76686203319810edacdfce424000",
   "publishedAt": "2026-12-14",
-  "notes": "图标重新做了\n· 「马」放到正中间，字体没换（还是那套黑体）\n· 底色换成琥珀黄，字墨黑压在上面，描边保留\n· 原来那种上半截黄条、字贴底的排版没了，整个方块更干净\n· 五个尺寸一起换"
+  "notes": "统计里加了「按类别」\n· 支出、收入分开算，上面两个按钮切换\n· 每一类都有金额、笔数、均笔、占比条，按金额从多到少排\n· 点任意一行，直接跳到该类的账单列表\n· 上面那个环形图改名叫「支出占比」，划清它只看支出\n· 按月、按年都跟着变"
 }
