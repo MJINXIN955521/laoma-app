@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.14.0",
-  "versionCode": 47,
-  "url": "https://aka.doubaocdn.com/s/8cyUF8z7kv",
-  "size": 197278,
-  "sha256": "bc0a225c5d58f3106afff7eb52eaaa3146a221492e6b9d1453ce8f4898dbf657",
+  "versionName": "2.15.0",
+  "versionCode": 48,
+  "url": "https://aka.doubaocdn.com/s/mdA4V3VhIf",
+  "size": 198989,
+  "sha256": "1e38f0a24be0107620e22dc2e866163fd7deb193e8a94bb9c347acc317a8554c",
   "publishedAt": "2026-12-14",
-  "notes": "点一下就直接装\n· 更新包里已经有包的话，按钮直接变成「安装已下载的 vX」，点了立刻打开安装器，不再重下\n· 打开更新页时就认出来了，不用再点检查\n· 安装前先把别的旧安装包删掉，只留要装的那个\n· 装完那一刻起，剩下的包也在下次开 App 时清掉"
+  "notes": "复制按钮能真复制了\n· 复制走系统剪贴板，点完真的粘得出来（之前只弹了提示，什么都没写进去）\n· 顺手补回几个掉线的接口：打开文章、收藏列表、取消收藏、导出 CSV、本地数据镜像\n· 列表和详情还多了个保底：原生接口不在时用网页自带复制"
 }
