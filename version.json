@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.7.1",
-  "versionCode": 37,
-  "url": "https://aka.doubaocdn.com/s/U6sqAkzQio",
-  "size": 145847,
-  "sha256": "8cacd1281d7097eb965b56561693810ed4acadc7c125191e056f304379d9e386",
+  "versionName": "2.7.2",
+  "versionCode": 38,
+  "url": "https://aka.doubaocdn.com/s/r3hf2Ipx8U",
+  "size": 146061,
+  "sha256": "a36a1522301070351beffeec1110a26db4e3c02074092279c7088085d8029d2a",
   "publishedAt": "2026-12-14",
-  "notes": "1. 软件更新改成自动检查：进「我的 → 软件更新」自动查有没有新版，不用再到处找链接\n2. 查到新版显示版本号和更新内容，点「下载并安装」自动下载并拉起安装\n3. 因为国内连 GitHub 不稳，清单会依次试 GitHub API、两个加速代理、直连、jsDelivr\n4. 旧的手动粘链接、选手机里安装包保留做兜底"
+  "notes": "1. 待办事项改成和记账、记录同一套卡纸风格：粗描边卡片、虚线分隔、左侧分类图标块\n2. 按未完成 / 已完成分组，未完成里有日期的按日期靠前\n3. 右侧勾选改成描边小方块，点一下变绿即完成；点左边进编辑\n4. 顶部三格统计也统一成描边卡纸"
 }
