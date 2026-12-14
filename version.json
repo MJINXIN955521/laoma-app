@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.10.1",
-  "versionCode": 43,
-  "url": "https://aka.doubaocdn.com/s/Z7k0jm39ZL",
-  "size": 192107,
-  "sha256": "a2e5957eb06a4ef45b96908a85de5d6441857d94a3c89588d9331c2b8e65e041",
+  "versionName": "2.11.0",
+  "versionCode": 44,
+  "url": "https://aka.doubaocdn.com/s/UokttzaTQ7",
+  "size": 192794,
+  "sha256": "45261c30f69bd2382c1772914a026549c3f549d953e1136c9e7d314c35be09ef",
   "publishedAt": "2026-12-14",
-  "notes": "能力详情页把学习资料排到最上面\n· 顺序改为：能力简介 → 学习资料（10 篇）→ 今日一练 → 本周自评 → 练习日志 → 现在最该做的一件事\n· 其他功能不变"
+  "notes": "清空数据按模块拆开了\n· 「我的 → 清空数据」点一下展开三项：清空记账 / 清空记录 / 清空待办\n· 每项显示当前数量，各点两次才清（第一次提示，第二次执行）\n· 清哪项只动哪项，另外两个模块的数据不受影响\n· 分类、标签、成长能力数据不会被清"
 }
