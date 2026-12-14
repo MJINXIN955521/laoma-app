@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.9.0",
-  "versionCode": 40,
-  "url": "https://aka.doubaocdn.com/s/NYAygrsMuQ",
-  "size": 190690,
-  "sha256": "ca5b8484e018826d13bd8fcad9e0f6da3afe446ebba40e65baae30c250dfe20f",
+  "versionName": "2.9.1",
+  "versionCode": 41,
+  "url": "https://aka.doubaocdn.com/s/TlSIVCJwcK",
+  "size": 191514,
+  "sha256": "da4ff6deb532aee3ec36f6dccac746a89c7e0f2a59f3f9633eed85aba34728f5",
   "publishedAt": "2026-12-14",
-  "notes": "搜索功能已删除：成长模块不再跳浏览器搜网页\n· 资料库全部内置，不联网、不跳转，点开就是正文\n· 九项能力各 10 篇，共 90 篇，按入门→进阶→精通→实操计划排好\n· 每篇都是具体方法、模板、数字标准和练习，不放空话\n· 原有已读标记、收藏、雷达、账单都不受影响"
+  "notes": "记录模块改成和待办同一套风格\n· 分类列表：一张描边卡纸，每行左侧图标块、中间分类名+条数、右侧箭头\n· 分类里的记录：同样一行一条，标题+摘要+标签，虚线分隔\n· 分类图标按名字自动配（账号🔑 银行卡💳 证件📄 日期📅 工作💼 学习📚 家庭🏠 装备🔧 等）\n· 四个模块（记账/记录/待办/成长）现在视觉一致"
 }
