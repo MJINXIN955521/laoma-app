@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.15.0",
-  "versionCode": 48,
-  "url": "https://aka.doubaocdn.com/s/mdA4V3VhIf",
-  "size": 198989,
-  "sha256": "1e38f0a24be0107620e22dc2e866163fd7deb193e8a94bb9c347acc317a8554c",
+  "versionName": "2.16.0",
+  "versionCode": 49,
+  "url": "https://aka.doubaocdn.com/s/UACAL1xdm3",
+  "size": 210492,
+  "sha256": "6eb66c65bbe9d3439e0ad3c42feecbaec297308cafbd45bd3e6b81bc1945d511",
   "publishedAt": "2026-12-14",
-  "notes": "复制按钮能真复制了\n· 复制走系统剪贴板，点完真的粘得出来（之前只弹了提示，什么都没写进去）\n· 顺手补回几个掉线的接口：打开文章、收藏列表、取消收藏、导出 CSV、本地数据镜像\n· 列表和详情还多了个保底：原生接口不在时用网页自带复制"
+  "notes": "图标换成「马」\n· 桌面图标里的「账」改成「马」，其余样式照旧（米白卡纸、顶黄色条、墨色描边）\n· 五个尺寸的图标一起换了，装完桌面图标会变"
 }
