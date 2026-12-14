@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.8.0",
-  "versionCode": 39,
-  "url": "https://aka.doubaocdn.com/s/FkXdHoDuzD",
-  "size": 152477,
-  "sha256": "0ddc9ea3af3f77ca74e8bc74737215076ded401092d0b97de69c44fa80cb0a81",
+  "versionName": "2.9.0",
+  "versionCode": 40,
+  "url": "https://aka.doubaocdn.com/s/NYAygrsMuQ",
+  "size": 190690,
+  "sha256": "ca5b8484e018826d13bd8fcad9e0f6da3afe446ebba40e65baae30c250dfe20f",
   "publishedAt": "2026-12-14",
-  "notes": "成长模块新增「每日雷达」，一键收取三个源的最新文章\n· 三个源：阮一峰科技周刊、少数派、InfoQ 中文，点「收取」十几秒抓完\n· 每条都尽量抓正文，抓不到会标「仅摘要」，不会点开一片空白\n· 文章按来源分组，可收藏，收取结果存在本机，以后换装也不丢\n· 待办事项列表改成和记账、记录一样的卡片行样式"
+  "notes": "搜索功能已删除：成长模块不再跳浏览器搜网页\n· 资料库全部内置，不联网、不跳转，点开就是正文\n· 九项能力各 10 篇，共 90 篇，按入门→进阶→精通→实操计划排好\n· 每篇都是具体方法、模板、数字标准和练习，不放空话\n· 原有已读标记、收藏、雷达、账单都不受影响"
 }
