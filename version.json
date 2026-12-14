@@ -1,10 +1,10 @@
 {
   "app": "laoma",
-  "versionName": "2.13.0",
-  "versionCode": 46,
-  "url": "https://aka.doubaocdn.com/s/ze3Tq7QDov",
-  "size": 196565,
-  "sha256": "f9c5072067aa652c1ff8a190de56b6d4716e54318db171b8f3da6e6e71a67586",
+  "versionName": "2.14.0",
+  "versionCode": 47,
+  "url": "https://aka.doubaocdn.com/s/8cyUF8z7kv",
+  "size": 197278,
+  "sha256": "bc0a225c5d58f3106afff7eb52eaaa3146a221492e6b9d1453ce8f4898dbf657",
   "publishedAt": "2026-12-14",
-  "notes": "更新完自动删安装包\n· 安装包不再下到公共「下载」文件夹，改下到 App 自己的目录，装完自动删掉\n· 每次打开 App 会检查：只要那次更新已经装上了，安装包立刻清掉\n· 下载了没装的那一份会留着，等你点安装\n· 顺带清理以前版本留在「下载」文件夹里的 laoma-*.apk\n· 其他功能没动"
+  "notes": "点一下就直接装\n· 更新包里已经有包的话，按钮直接变成「安装已下载的 vX」，点了立刻打开安装器，不再重下\n· 打开更新页时就认出来了，不用再点检查\n· 安装前先把别的旧安装包删掉，只留要装的那个\n· 装完那一刻起，剩下的包也在下次开 App 时清掉"
 }
